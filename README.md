@@ -7,7 +7,6 @@
 Prolonged sitting and screen work often cause neck, back, wrist, and shoulder stiffness, yet many people forget to move or struggle to track discomfort patterns. SuvaMove provides quick, guided mobility routines, local-first pain logging on an interactive body map, gentle break alerts, and recovery trends—all working without a network connection and syncing later via Firebase.
 
 ---
-
 ## Screenshots
 
 Place screenshots under `docs/screenshots/` using these exact filenames:
